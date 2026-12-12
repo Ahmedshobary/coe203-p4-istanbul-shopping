@@ -41,6 +41,8 @@ python parquet_subset.py retail.parquet --country "United Kingdom" --month 2010-
 - `CLEANING_REPORT.md`: observed issues, decisions and reconciliation.
 - `test_project.py`: synthetic cases plus Excel-to-SQLite-to-HTTP tests.
 
+- [`contributions/`](contributions/): individual contribution statement and two cleaning examples.
+
 Data: Daqing Chen, *Online Retail II*, UCI Machine Learning Repository,
 [DOI 10.24432/C5CG6D](https://doi.org/10.24432/C5CG6D), CC BY 4.0.
 The pipeline changes formatting, classifies lines and adds derived columns.

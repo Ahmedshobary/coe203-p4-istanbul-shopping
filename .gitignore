@@ -1,6 +1,5 @@
-.venv/
 __pycache__/
-*.pyc
-demo-output/
-full-output/
-customer_shopping_data.csv
+.venv/
+*.sqlite*
+*.parquet
+*.xlsx

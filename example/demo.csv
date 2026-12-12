@@ -1,8 +1,0 @@
-invoice_no,category,quantity,price,invoice_date,shopping_mall
-DEMO1,Clothing,2,30.00,13/01/2024,Demo Mall A
-DEMO2,Books,1,10.00,14/01/2024,Demo Mall B
-DEMO3,Clothing,2,30.00,15/02/2024,Demo Mall A
-DEMO4,Books,3,24.00,15/02/2024,Demo Mall B
-DEMO4,Books,3,24.00,15/02/2024,Demo Mall B
-DEMO5,Shoes,-2,18.00,15/02/2024,Demo Mall B
-DEMO6,,1,18.00,15/02/2024,Demo Mall A
